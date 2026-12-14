@@ -1,0 +1,32 @@
+data/
+__pycache__/
+.env*
+*.pyc
+
+# Local operations and private artifacts
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.log.*
+*.bak
+*.key
+*.pem
+*.pfx
+*.p12
+*.xls*
+*.csv
+*.tsv
+*.zip
+exports/
+backups/
+logs/
+.venv/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+/header-aliases.local.json
+
+# Only the manually reviewed synthetic portfolio capture
+!docs/media/studio-demo.png
